@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#0B132B"
+    android:padding="4dp">
+
+    <!-- LETTERS LAYER -->
+    <LinearLayout
+        android:id="@+id/layer_letters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Row 1: Q W E R T Y U I O P -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+            <Button style="@style/PvKey" android:text="¤" />
+            <Button style="@style/PvKey" android:text="M̳" />
+            <Button style="@style/PvKey" android:text="ᄃ" />
+            <Button style="@style/PvKey" android:text="२" />
+            <Button style="@style/PvKey" android:text="F̳" />
+            <Button style="@style/PvKey" android:text="∆̳" />
+            <Button style="@style/PvKey" android:text="V̲" />
+            <Button style="@style/PvKey" android:text="•" />
+            <Button style="@style/PvKey" android:text="✲" />
+            <Button style="@style/PvKey" android:text="ɸ" />
+        </LinearLayout>
+
+        <!-- Row 2: A S D F G H J K L -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:paddingHorizontal="14dp">
+            <Button style="@style/PvKey" android:text="Δ" />
+            <Button style="@style/PvKey" android:text="₴" />
+            <Button style="@style/PvKey" android:text="כ" />
+            <Button style="@style/PvKey" android:text="F̲" />
+            <Button style="@style/PvKey" android:text="C̳" />
+            <Button style="@style/PvKey" android:text="↤" />
+            <Button style="@style/PvKey" android:text="••" />
+            <Button style="@style/PvKey" android:text="&lt;" />
+            <Button style="@style/PvKey" android:text="ǀ" />
+        </LinearLayout>
+
+        <!-- Row 3: Z X C V B N M + DEL -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+            <Button style="@style/PvKey" android:text="Z̶" />
+            <Button style="@style/PvKey" android:text="❈" />
+            <Button style="@style/PvKey" android:text="C̲" />
+            <Button style="@style/PvKey" android:text="V̳" />
+            <Button style="@style/PvKey" android:text="3" />
+            <Button style="@style/PvKey" android:text="Λ̳" />
+            <Button style="@style/PvKey" android:text="Λ̲" />
+            <Button android:id="@+id/btn_del_letters" style="@style/PvFuncKey" android:layout_weight="1.5" android:text="⌫" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- NUMBERS & SYMBOLS LAYER -->
+    <LinearLayout
+        android:id="@+id/layer_numbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- Row 1: 1 2 3 4 5 6 7 8 9 0 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+            <Button style="@style/PvKey" android:text="\?" />
+            <Button style="@style/PvKey" android:text="\?̲" />
+            <Button style="@style/PvKey" android:text="\?̳" />
+            <Button style="@style/PvKey" android:text="५" />
+            <Button style="@style/PvKey" android:text="Б̲" />
+            <Button style="@style/PvKey" android:text="Б̳" />
+            <Button style="@style/PvKey" android:text="又" />
+            <Button style="@style/PvKey" android:text="§" />
+            <Button style="@style/PvKey" android:text="९" />
+            <Button style="@style/PvKey" android:text="-" />
+        </LinearLayout>
+
+        <!-- Row 2: Common Punctuation -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+            <Button style="@style/PvKey" android:text="/" />
+            <Button style="@style/PvKey" android:text=":" />
+            <Button style="@style/PvKey" android:text=";" />
+            <Button style="@style/PvKey" android:text="(" />
+            <Button style="@style/PvKey" android:text=")" />
+            <Button style="@style/PvKey" android:text="$" />
+            <Button style="@style/PvKey" android:text="&amp;" />
+            <Button style="@style/PvKey" android:text="\@" />
+            <Button style="@style/PvKey" android:text="&quot;" />
+        </LinearLayout>
+
+        <!-- Row 3: More Punctuation + DEL -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+            <Button style="@style/PvKey" android:text="." />
+            <Button style="@style/PvKey" android:text="," />
+            <Button style="@style/PvKey" android:text="!" />
+            <Button style="@style/PvKey" android:text="&apos;" />
+            <Button style="@style/PvKey" android:text="+" />
+            <Button style="@style/PvKey" android:text="=" />
+            <Button style="@style/PvKey" android:text="_" />
+            <Button android:id="@+id/btn_del_numbers" style="@style/PvFuncKey" android:layout_weight="1.5" android:text="⌫" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- BOTTOM CONTROL ROW -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+        <Button android:id="@+id/btn_toggle_num" style="@style/PvFuncKey" android:layout_weight="1.4" android:text="123" />
+        <Button android:id="@+id/btn_switch_ime" style="@style/PvFuncKey" android:layout_weight="1.2" android:text="🌐" />
+        <Button android:id="@+id/btn_space" style="@style/PvKey" android:layout_weight="4.5" android:text="PURPOSEVERSE" />
+        <Button android:id="@+id/btn_enter" style="@style/PvFuncKey" android:layout_weight="1.6" android:text="↵" />
+    </LinearLayout>
+</LinearLayout>
